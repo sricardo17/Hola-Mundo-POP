@@ -1,0 +1,18 @@
+# definimos una clase
+class Saludo:
+  def __init__(self, mensaje):
+# añadimos un atributo
+        self.mensaje = mensaje
+
+  def mostrar(self):
+# como imprime el mensaje
+        print("hola mundo")
+
+# creamos un objeto de clase
+mi_saludo = Saludo ("holamundo")
+
+# mostramos el mensaje
+mi_saludo.mostrar()
+
+
+
